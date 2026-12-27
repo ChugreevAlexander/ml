@@ -4,3 +4,7 @@ __pycache__/
 .DS_Store
 .idea/
 .env
+submission.csv
+submission_catboost.csv
+submission_random_forest.csv
+submission_regression_backup.csv
